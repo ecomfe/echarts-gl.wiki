@@ -1,8 +1,8 @@
 ### v0.2.0
 
-+ [+] 添加平面地图模式，见示例[微博签到数据](http://echarts.baidu.com/x/doc/example/map3d_weibo.html)。
-+ [+] 添加环境图设置，见示例[map3d_sun](http://echarts.baidu.com/x/doc/example/map3d_sun.html)。
-+ [+] 添加日照设置，见示例[map3d_sun](http://echarts.baidu.com/x/doc/example/map3d_sun.html)。
++ 【+】 添加平面地图模式，见示例[微博签到数据](http://echarts.baidu.com/x/doc/example/map3d_weibo.html)。
++ 【+】 添加环境图设置，见示例[map3d_sun](http://echarts.baidu.com/x/doc/example/map3d_sun.html)。
++ 【+】 添加日照设置，见示例[map3d_sun](http://echarts.baidu.com/x/doc/example/map3d_sun.html)。
 + [^] MarkPoint 优化，支持鼠标事件。
 + [^] Hover 判断性能优化。
 + [^] 支持 `clickable`, `hoverable` 配置。
