@@ -5,6 +5,7 @@
 + [+] 添加日照设置，见示例[map3d_sun](http://echarts.baidu.com/x/doc/example/map3d_sun.html)。
 + [^] MarkPoint 优化，支持鼠标事件。
 + [^] Hover 判断性能优化。
++ [^] 支持 `clickable`, `hoverable` 配置。
 + [^] 鼠标漫游优化，使用单独的 `roam` 配置项
     + 加入 `zoom`, `minZoom`, `maxZoom` 配置项支持缩放配置
     + 加入 `autoRotateAfterStill` 配置项。
